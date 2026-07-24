@@ -1,0 +1,39 @@
+{
+  "name": "yyyyyyyy.info",
+  "version": "1.2.0",
+  "description": "Experimental web ecology & brutalist net art engine — zero-build maximalist portfolio artifact",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://yyyyyyyy.info",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zazieproductions/yyyyyyyy.info.git"
+  },
+  "keywords": [
+    "creative-technology",
+    "net-art",
+    "brutalism",
+    "generative-css",
+    "portfolio",
+    "experimental-web"
+  ],
+  "scripts": {
+    "dev": "vite --host --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "lint": "prettier --check .",
+    "format": "prettier --write .",
+    "audit:links": "node scripts/audit-links.mjs",
+    "gen:classes": "node scripts/generate-classes.mjs",
+    "test:visual": "echo 'TODO: implement playwright visual diff against index.html'",
+    "deploy": "echo 'See docs/DEPLOYMENT.md — static rsync + cloudflare purge'"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "prettier": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,38 @@
+# Node / DX wrapper
+node_modules/
+dist/
+.vite/
+.parcel-cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.local
+
+# Media large artifacts (keep repo lean)
+# Uncomment if you vendor large images locally:
+/images/*.psd
+/media/*.mov
+/media/*.mp4
+*.ogg
+
+# Cache
+.cache/
+tmp/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Optional generated archives
+*.zip
+bundle/
